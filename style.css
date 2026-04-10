@@ -1,0 +1,53 @@
+body {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+    margin-top: 100px;
+}
+
+/* CENTER INPUT */
+#inputArea {
+    display: flex;
+    justify-content: center;
+}
+
+/* INPUT + TEXTAREA */
+input, textarea {
+    padding: 12px;
+    width: 80%;
+    max-width: 800px;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+}
+
+/* TEXTAREA */
+textarea {
+    min-height: 150px;
+    max-height: 500px;
+    overflow-y: auto;
+    resize: none;
+    transition: height 0.2s ease;
+}
+
+/* BUTTON */
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1e293b;
+    color: white;
+}
+
+/* RESULT */
+#resultBox {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
