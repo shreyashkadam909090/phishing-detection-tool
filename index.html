@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Phishing Detection Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Phishing Detection Tool</h1>
+
+<div>
+    <button onclick="selectMode('url')">Check URL</button>
+    <button onclick="selectMode('email')">Check Email</button>
+    <button onclick="selectMode('header')">Check Header</button>
+</div>
+
+<div id="inputArea">
+    <input type="text" id="userInput" placeholder="Enter URL here">
+</div>
+
+<br>
+
+<button onclick="checkPhishing()">Scan</button>
+<button onclick="clearInput()">Clear</button>
+
+<h3 id="resultBox"></h3>
+<ul id="reasons"></ul>
+
+<script src="script.js"></script>
+
+</body>
+</html>

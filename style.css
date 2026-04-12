@@ -1,0 +1,72 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #0b132b, #1c2541, #3a506b);
+    color: white;
+    text-align: center;
+}
+
+/* INPUT AREA */
+input, textarea {
+    width: 70%;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+
+/* TEXTAREA SIZE */
+textarea {
+    height: 180px;
+    resize: vertical;
+}
+
+/* ALL BUTTONS */
+button {
+    padding: 10px 22px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+button:hover {
+    transform: scale(1.05);
+}
+
+/* SCAN BUTTON (GREEN) */
+button[onclick="checkPhishing()"] {
+    background-color: #2ecc71;
+    color: white;
+}
+
+/* CLEAR BUTTON (RED) */
+button[onclick="clearInput()"] {
+    background-color: #e74c3c;
+    color: white;
+}
+
+/* MODE BUTTONS (TOP) */
+button[onclick^="selectMode"] {
+    background-color: #ffffff;
+    color: black;
+}
+
+/* RESULT TEXT */
+#resultBox {
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+/* REASONS LIST */
+#reasons li {
+    background: rgba(255, 0, 0, 0.2);
+    margin: 6px auto;
+    padding: 8px;
+    border-radius: 6px;
+    width: 50%;
+    list-style: none;
+}
